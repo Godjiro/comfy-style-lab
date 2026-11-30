@@ -89,9 +89,10 @@ def load_events(path: Path) -> List[Dict[str, Any]]:
 
 def cluster_key(event: Dict[str, Any]) -> str:
     aspect = ascii_text(event.get("aspect", "unknown")).lower()
+    workflow = ascii_text(event.get("workflow", "")).lower()
     target = ascii_text(event.get("target", "")).lower()
     note_tokens = sorted(set(tokens(event.get("note", ""))))[:4]
-    return aspect + "|" + target + "|" + "|".join(note_tokens)
+    return aspect + "|" + workflow + "|" + target + "|" + "|".join(note_tokens)
 
 
 def build_lessons(events: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
@@ -127,6 +128,13 @@ def build_lessons(events: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
 
         aspects = sorted({ascii_text(item[0].get("aspect", "")) for item in items})
         targets = sorted({ascii_text(item[0].get("target", "")) for item in items})
+        workflows = sorted(
+            {
+                ascii_text(item[0].get("workflow", ""))
+                for item in items
+                if ascii_text(item[0].get("workflow", "")).strip()
+            }
+        )
         notes = [
             ascii_text(item[0].get("note", ""))
             for item in items
@@ -143,6 +151,7 @@ def build_lessons(events: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
                 "explicit": explicit_count,
                 "aspects": aspects,
                 "targets": targets,
+                "workflows": workflows,
                 "notes": notes[:5],
             }
         )

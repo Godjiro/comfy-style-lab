@@ -56,6 +56,7 @@ def main() -> int:
     parser.add_argument("--rating", required=True, type=float, help="1..5")
     parser.add_argument("--evidence", required=True, choices=sorted(EVIDENCE))
     parser.add_argument("--note", default="", help="short evaluation note")
+    parser.add_argument("--workflow", default="", help="workflow or recipe id")
     parser.add_argument("--source", default="user", choices=("user", "agent"))
     parser.add_argument("--session", default=os.environ.get("OPENCODE_SESSION_ID", "unknown"))
     args = parser.parse_args()
@@ -73,6 +74,7 @@ def main() -> int:
         "rating": args.rating,
         "evidence": ascii_text(args.evidence),
         "source": ascii_text(args.source),
+        "workflow": ascii_text(args.workflow),
         "note": ascii_text(args.note),
     }
 

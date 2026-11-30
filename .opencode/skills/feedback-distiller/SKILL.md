@@ -13,7 +13,9 @@ description: Turn user evaluations into ranked lessons stored in the repository
 
 Run from the project root:
 
-`python scripts/feedback_log.py --target PATH --aspect ASPECT --rating 1..5 --evidence explicit|action|inference --note "short note"`
+`python scripts/feedback_log.py --target PATH --aspect ASPECT --rating 1..5 --evidence explicit|action|inference --workflow RECIPE_ID --note "short note"`
+
+`--workflow` is optional but recommended when the judgement is about a reusable recipe. Example ids: `stylecomp_action`, `reduced_6_model_set`, `openpose_controlnet`.
 
 Allowed aspects: `correctness`, `reproducibility`, `quality`, `novelty`, `speed`, `cost`.
 
@@ -22,10 +24,12 @@ Use `explicit` only when the user stated the judgement in words. Use `action` fo
 ## Distill
 
 1. Run `python scripts/distill_feedback.py`.
-2. Read `feedback/lessons.json` and `docs/lessons_learned.md`.
-3. Report the top 3 positive and top 3 negative lessons.
-4. If the user asks for a model phrasing pass, use `opencode/big-pickle` only for wording. Never let the model change the scores.
-5. Commit only `feedback/events.jsonl`, `feedback/lessons.json` and `docs/lessons_learned.md`. Never run `git add -A`.
+2. Run `python scripts/build_playbook.py` to refresh `docs/workflow_playbook.md`.
+3. Read `feedback/lessons.json`, `docs/lessons_learned.md` and `docs/workflow_playbook.md`.
+4. Report the top 3 positive and top 3 negative lessons.
+5. If the user asks for a model phrasing pass, use `opencode/big-pickle` only for wording. Never let the model change the scores.
+6. For automatic sync, run `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/sync_feedback.ps1`. It skips while ComfyUI is busy.
+7. Commit only `feedback/events.jsonl`, `feedback/lessons.json`, `docs/lessons_learned.md`, `docs/workflow_playbook.md` and `docs/style_weight_policy.md`. Never run `git add -A`.
 
 ## Rules
 

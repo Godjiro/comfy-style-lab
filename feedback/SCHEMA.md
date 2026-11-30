@@ -12,11 +12,12 @@ All bytes are ASCII; non-ASCII text is stored as \u escapes by the logger.
 - `rating`: 1..5; 3 is neutral, 5 strong positive, 1 strong negative
 - `evidence`: `explicit`, `action`, or `inference`
 - `source`: `user` or `agent`
+- `workflow`: optional workflow or recipe id, for example `stylecomp_action`
 - `note`: short ASCII note; Russian text is escaped by the logger
 
 ## Example
 
-{"ts":"2026-11-30T12:00:00Z","session":"ses_1","target":"docs/model_selection.md","aspect":"quality","rating":4,"evidence":"explicit","source":"user","note":"kept 6 models"}
+{"ts":"2026-11-30T12:00:00Z","session":"ses_1","target":"docs/model_selection.md","aspect":"quality","rating":4,"evidence":"explicit","source":"user","workflow":"reduced_6_model_set","note":"kept 6 models"}
 
 ## Scoring
 

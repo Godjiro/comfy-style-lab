@@ -39,6 +39,8 @@ opencode.json
 
 # Distiller runtime
 feedback/.lock
+feedback/.sync.lock
+feedback/sync.log
 
 # Secrets
 .env

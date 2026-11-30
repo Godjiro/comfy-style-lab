@@ -25,6 +25,7 @@ diag_all_log.json
 
 # Tooling and local configuration
 _tools/
+_pipeline/
 dashboard/
 .opencode/*
 !.opencode/commands/

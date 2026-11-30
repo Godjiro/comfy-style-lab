@@ -1,6 +1,6 @@
 [
   {
-    "key": "correctness|c:\\users\\user\\pictures\\opencodepix\\bouguereau_acc_controlnet_pose_30112026.png|508ce8e1|controlnet|openpose|pid",
+    "key": "correctness||e:\\ai\\comfy\\daylyart\\2026-11-30\\generations\\accuracypass\\bouguereau_acc_controlnet_pose_30112026.png|508ce8e1|controlnet|openpose|pid",
     "sign": "avoid",
     "score": -1.8,
     "confidence": 0.5,
@@ -11,14 +11,15 @@
       "correctness"
     ],
     "targets": [
-      "C:\\Users\\user\\Pictures\\OpenCodePix\\bouguereau_acc_controlnet_pose_30112026.png"
+      "E:\\AI\\Comfy\\DaylyArt\\2026-11-30\\Generations\\AccuracyPass\\bouguereau_acc_controlnet_pose_30112026.png"
     ],
+    "workflows": [],
     "notes": [
       "pid 508ce8e1 OpenPose ControlNet worst result, rejected by user."
     ]
   },
   {
-    "key": "correctness|c:\\users\\user\\pictures\\opencodepix\\bouguereau_guide_stylecomp_30112026.png|and|c6e94b25|guide|nonsensical",
+    "key": "correctness||e:\\ai\\comfy\\daylyart\\2026-11-30\\generations\\syntheticguide\\bouguereau_guide_stylecomp_30112026.png|and|c6e94b25|guide|nonsensical",
     "sign": "avoid",
     "score": -1.8,
     "confidence": 0.5,
@@ -29,14 +30,15 @@
       "correctness"
     ],
     "targets": [
-      "C:\\Users\\user\\Pictures\\OpenCodePix\\bouguereau_guide_stylecomp_30112026.png"
+      "E:\\AI\\Comfy\\DaylyArt\\2026-11-30\\Generations\\SyntheticGuide\\bouguereau_guide_stylecomp_30112026.png"
     ],
+    "workflows": [],
     "notes": [
       "pid c6e94b25 synthetic guide worse and nonsensical."
     ]
   },
   {
-    "key": "correctness|c:\\users\\user\\pictures\\opencodepix\\bouguereau_guide_chain10_30112026.png|chain|d16405a9|guide|pid",
+    "key": "correctness||e:\\ai\\comfy\\daylyart\\2026-11-30\\generations\\syntheticguide\\bouguereau_guide_chain10_30112026.png|chain|d16405a9|guide|pid",
     "sign": "avoid",
     "score": -1.8,
     "confidence": 0.5,
@@ -47,14 +49,15 @@
       "correctness"
     ],
     "targets": [
-      "C:\\Users\\user\\Pictures\\OpenCodePix\\bouguereau_guide_chain10_30112026.png"
+      "E:\\AI\\Comfy\\DaylyArt\\2026-11-30\\Generations\\SyntheticGuide\\bouguereau_guide_chain10_30112026.png"
     ],
+    "workflows": [],
     "notes": [
       "pid d16405a9 synthetic guide chain worse."
     ]
   },
   {
-    "key": "correctness|c:\\users\\user\\pictures\\opencodepix\\bouguereau_guide_sleep_stylecomp_30112026.png|d5a51221|guide|pid|sleep",
+    "key": "correctness||e:\\ai\\comfy\\daylyart\\2026-11-30\\generations\\syntheticguide\\bouguereau_guide_sleep_stylecomp_30112026.png|d5a51221|guide|pid|sleep",
     "sign": "avoid",
     "score": -1.8,
     "confidence": 0.5,
@@ -65,14 +68,15 @@
       "correctness"
     ],
     "targets": [
-      "C:\\Users\\user\\Pictures\\OpenCodePix\\bouguereau_guide_sleep_stylecomp_30112026.png"
+      "E:\\AI\\Comfy\\DaylyArt\\2026-11-30\\Generations\\SyntheticGuide\\bouguereau_guide_sleep_stylecomp_30112026.png"
     ],
+    "workflows": [],
     "notes": [
       "pid d5a51221 synthetic guide with Sleep style worse."
     ]
   },
   {
-    "key": "correctness|c:\\users\\user\\pictures\\opencodepix\\bouguereau_guide_dark_stylecomp_30112026.png|72937d7a|dark|guide|pid",
+    "key": "correctness||e:\\ai\\comfy\\daylyart\\2026-11-30\\generations\\syntheticguide\\bouguereau_guide_dark_stylecomp_30112026.png|72937d7a|dark|guide|pid",
     "sign": "avoid",
     "score": -1.8,
     "confidence": 0.5,
@@ -83,14 +87,15 @@
       "correctness"
     ],
     "targets": [
-      "C:\\Users\\user\\Pictures\\OpenCodePix\\bouguereau_guide_dark_stylecomp_30112026.png"
+      "E:\\AI\\Comfy\\DaylyArt\\2026-11-30\\Generations\\SyntheticGuide\\bouguereau_guide_dark_stylecomp_30112026.png"
     ],
+    "workflows": [],
     "notes": [
       "pid 72937d7a dark synthetic guide worse."
     ]
   },
   {
-    "key": "correctness|c:\\users\\user\\pictures\\opencodepix\\bouguereau_stylecomp_action_30112026.png|2fd4dc6d|action|best|but",
+    "key": "correctness||e:\\ai\\comfy\\daylyart\\2026-11-30\\generations\\stylecomposition\\bouguereau_stylecomp_action_30112026.png|2fd4dc6d|action|best|but",
     "sign": "keep",
     "score": 0.9,
     "confidence": 0.5,
@@ -101,14 +106,15 @@
       "correctness"
     ],
     "targets": [
-      "C:\\Users\\user\\Pictures\\OpenCodePix\\bouguereau_stylecomp_action_30112026.png"
+      "E:\\AI\\Comfy\\DaylyArt\\2026-11-30\\Generations\\StyleComposition\\bouguereau_stylecomp_action_30112026.png"
     ],
+    "workflows": [],
     "notes": [
       "pid 2fd4dc6d action StyleComposition best so far but stick control still imprecise."
     ]
   },
   {
-    "key": "correctness|c:\\users\\user\\pictures\\opencodepix\\bouguereau_acc_stylecomp_comp13_30112026.png|boy|bright|circle|f8c7e593",
+    "key": "correctness||e:\\ai\\comfy\\daylyart\\2026-11-30\\generations\\accuracypass\\bouguereau_acc_stylecomp_comp13_30112026.png|boy|bright|circle|f8c7e593",
     "sign": "avoid",
     "score": -0.9,
     "confidence": 0.5,
@@ -119,10 +125,49 @@
       "correctness"
     ],
     "targets": [
-      "C:\\Users\\user\\Pictures\\OpenCodePix\\bouguereau_acc_stylecomp_comp13_30112026.png"
+      "E:\\AI\\Comfy\\DaylyArt\\2026-11-30\\Generations\\AccuracyPass\\bouguereau_acc_stylecomp_comp13_30112026.png"
     ],
+    "workflows": [],
     "notes": [
       "pid f8c7e593 boy holds hoop by hand instead of guiding with stick; bright circle weaker."
+    ]
+  },
+  {
+    "key": "quality||e:\\ai\\comfy\\daylyart\\2026-11-30\\generations\\ipadapter\\styletransfertag\\bouguereau_st_chain_30112026.png|56d044b0|and|chained|composition",
+    "sign": "avoid",
+    "score": -0.72,
+    "confidence": 0.5,
+    "rank": 0.396,
+    "count": 1,
+    "explicit": 1,
+    "aspects": [
+      "quality"
+    ],
+    "targets": [
+      "E:\\AI\\Comfy\\DaylyArt\\2026-11-30\\Generations\\IPAdapter\\StyleTransferTag\\bouguereau_st_chain_30112026.png"
+    ],
+    "workflows": [],
+    "notes": [
+      "pid 56d044b0 chained style plus composition is overbaked and too contrasty."
+    ]
+  },
+  {
+    "key": "quality||e:\\ai\\comfy\\daylyart\\2026-11-30\\generations\\ipadapter\\styletransfertag\\bouguereau_st_baseline_30112026.png|and|baseline|c07068ae|contrasty",
+    "sign": "avoid",
+    "score": -0.72,
+    "confidence": 0.5,
+    "rank": 0.396,
+    "count": 1,
+    "explicit": 1,
+    "aspects": [
+      "quality"
+    ],
+    "targets": [
+      "E:\\AI\\Comfy\\DaylyArt\\2026-11-30\\Generations\\IPAdapter\\StyleTransferTag\\bouguereau_st_baseline_30112026.png"
+    ],
+    "workflows": [],
+    "notes": [
+      "pid c07068ae baseline is overbaked and too contrasty."
     ]
   }
 ]

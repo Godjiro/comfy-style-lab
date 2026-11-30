@@ -1,0 +1,44 @@
+# Local environments and caches
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Model weights and large binaries
+models/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.gguf
+*.bin
+
+# Raw corpora, outputs and active logs
+2026-*/
+outputs/
+logs/
+*_log.json
+final_manifest.json
+final_generation_log.json
+diag_all_log.json
+
+# Tooling and local configuration
+_tools/
+dashboard/
+.opencode/
+_skills/
+daylyArt.md
+AGENTS.md
+opencode.json
+
+# Secrets
+.env
+*.env
+secrets.*
+*.key
+CIVITAI_API_TOKEN=*
+
+# OS files
+Thumbs.db
+Desktop.ini

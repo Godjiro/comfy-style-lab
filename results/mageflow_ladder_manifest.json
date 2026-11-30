@@ -1,0 +1,74 @@
+[
+  {
+    "k": 1,
+    "workflow": "E:\\AI\\Comfy\\DaylyArt\\_pipeline\\final_wf\\mageflow_ladder_1_EN.json",
+    "final_prefix": "MageFlowLadder1_EN_26112026",
+    "source_prefix": "MageFlowLadder1Source_EN_26112026",
+    "refs": [
+      "allref_029.jpg"
+    ]
+  },
+  {
+    "k": 2,
+    "workflow": "E:\\AI\\Comfy\\DaylyArt\\_pipeline\\final_wf\\mageflow_ladder_2_EN.json",
+    "final_prefix": "MageFlowLadder2_EN_26112026",
+    "source_prefix": "MageFlowLadder2Source_EN_26112026",
+    "refs": [
+      "allref_029.jpg",
+      "allref_037.jpg"
+    ]
+  },
+  {
+    "k": 3,
+    "workflow": "E:\\AI\\Comfy\\DaylyArt\\_pipeline\\final_wf\\mageflow_ladder_3_EN.json",
+    "final_prefix": "MageFlowLadder3_EN_26112026",
+    "source_prefix": "MageFlowLadder3Source_EN_26112026",
+    "refs": [
+      "allref_029.jpg",
+      "allref_037.jpg",
+      "allref_003.png"
+    ]
+  },
+  {
+    "k": 4,
+    "workflow": "E:\\AI\\Comfy\\DaylyArt\\_pipeline\\final_wf\\mageflow_ladder_4_EN.json",
+    "final_prefix": "MageFlowLadder4_EN_26112026",
+    "source_prefix": "MageFlowLadder4Source_EN_26112026",
+    "refs": [
+      "allref_029.jpg",
+      "allref_037.jpg",
+      "allref_003.png",
+      "ref_pimenov_4.jpg"
+    ]
+  },
+  {
+    "k": 6,
+    "workflow": "E:\\AI\\Comfy\\DaylyArt\\_pipeline\\final_wf\\mageflow_ladder_6_EN.json",
+    "final_prefix": "MageFlowLadder6_EN_26112026",
+    "source_prefix": "MageFlowLadder6Source_EN_26112026",
+    "refs": [
+      "allref_029.jpg",
+      "allref_037.jpg",
+      "allref_003.png",
+      "ref_pimenov_4.jpg",
+      "allref_024.jpg",
+      "allref_001.png"
+    ]
+  },
+  {
+    "k": 8,
+    "workflow": "E:\\AI\\Comfy\\DaylyArt\\_pipeline\\final_wf\\mageflow_ladder_8_EN.json",
+    "final_prefix": "MageFlowLadder8_EN_26112026",
+    "source_prefix": "MageFlowLadder8Source_EN_26112026",
+    "refs": [
+      "allref_029.jpg",
+      "allref_037.jpg",
+      "allref_003.png",
+      "ref_pimenov_4.jpg",
+      "allref_024.jpg",
+      "allref_001.png",
+      "allref_030.jpg",
+      "allref_042.jpg"
+    ]
+  }
+]

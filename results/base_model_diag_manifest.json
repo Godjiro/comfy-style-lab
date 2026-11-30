@@ -1,0 +1,19 @@
+[
+  {
+    "model": "twopass_base_noref",
+    "workflow": "E:\\AI\\Comfy\\DaylyArt\\_pipeline\\final_wf\\base_twopass_noref_EN.json",
+    "final_prefix": "TwoPassBaseNoRef_EN_26112026",
+    "source_prefix": "TwoPassBaseNoRefSource_EN_26112026"
+  },
+  {
+    "model": "twopass_base_withref",
+    "workflow": "E:\\AI\\Comfy\\DaylyArt\\_pipeline\\final_wf\\base_twopass_withref_EN.json",
+    "final_prefix": "TwoPassBaseWithRef_EN_26112026",
+    "source_prefix": "TwoPassBaseWithRefSource_EN_26112026"
+  },
+  {
+    "model": "single_refs_base",
+    "workflow": "E:\\AI\\Comfy\\DaylyArt\\_pipeline\\final_wf\\base_single_refs_EN.json",
+    "final_prefix": "SingleRefsBase_EN_26112026"
+  }
+]

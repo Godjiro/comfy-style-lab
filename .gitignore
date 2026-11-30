@@ -26,11 +26,18 @@ diag_all_log.json
 # Tooling and local configuration
 _tools/
 dashboard/
-.opencode/
+.opencode/*
+!.opencode/commands/
+!.opencode/skills/
+.opencode/skills/*
+!.opencode/skills/feedback-distiller/
 _skills/
 daylyArt.md
 AGENTS.md
 opencode.json
+
+# Distiller runtime
+feedback/.lock
 
 # Secrets
 .env

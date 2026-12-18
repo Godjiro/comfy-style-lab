@@ -95,6 +95,69 @@
     ]
   },
   {
+    "key": "correctness|lada_triggeronly_validation|e:\\ai\\comfy\\daylyart\\2026-12-17\\2026-12-17_josef_lada_lora\\configs\\sweep_trigonly_goal.py|and|bare|black|colour",
+    "sign": "avoid",
+    "score": -1.8,
+    "confidence": 0.5,
+    "rank": 0.99,
+    "count": 1,
+    "explicit": 1,
+    "aspects": [
+      "correctness"
+    ],
+    "targets": [
+      "E:\\AI\\Comfy\\DaylyArt\\2026-12-17\\2026-12-17_josef_lada_lora\\configs\\sweep_trigonly_goal.py"
+    ],
+    "workflows": [
+      "lada_triggeronly_validation"
+    ],
+    "notes": [
+      "User rejected 'green uniform' and heavy (...:1.4) weighting in Lada prompts: the corpus is black-and-white/sepia graphics, so colour words and strong weights compete with the svejkstyle trigger. Bare content prompts only: no colour, light, stroke, detail words and no weights."
+    ]
+  },
+  {
+    "key": "correctness|prompt_batch_preflight|e:\\ai\\comfy\\daylyart\\2026-12-17\\2026-12-17_josef_lada_lora\\configs\\sweep_trigonly_goal.py|amplify|and|any|bare",
+    "sign": "avoid",
+    "score": -1.8,
+    "confidence": 0.5,
+    "rank": 0.99,
+    "count": 1,
+    "explicit": 1,
+    "aspects": [
+      "correctness"
+    ],
+    "targets": [
+      "E:\\AI\\Comfy\\DaylyArt\\2026-12-17\\2026-12-17_josef_lada_lora\\configs\\sweep_trigonly_goal.py"
+    ],
+    "workflows": [
+      "prompt_batch_preflight"
+    ],
+    "notes": [
+      "Mandatory preflight: render and visually inspect the bare prompt on the base model before queuing ANY LoRA batch. Bare prompt 'a soldier and a small round robot walking on a cobblestone street' produced three robots, so the LoRA sweep would amplify the failure."
+    ]
+  },
+  {
+    "key": "correctness|prompt_batch_preflight|e:\\ai\\comfy\\daylyart\\2026-12-17\\2026-12-17_josef_lada_lora\\configs\\preflight_bare_prompts.py|alone|and|are|content",
+    "sign": "avoid",
+    "score": -1.8,
+    "confidence": 0.5,
+    "rank": 0.99,
+    "count": 1,
+    "explicit": 1,
+    "aspects": [
+      "correctness"
+    ],
+    "targets": [
+      "E:\\AI\\Comfy\\DaylyArt\\2026-12-17\\2026-12-17_josef_lada_lora\\configs\\preflight_bare_prompts.py"
+    ],
+    "workflows": [
+      "prompt_batch_preflight"
+    ],
+    "notes": [
+      "Do not report a render step as 'without errors' on technical success alone; 5/5 PNG written did not mean the prompts worked - 4/5 failed content (three robots instead of one robot plus one soldier). Technical execution and content correctness are separate verdicts."
+    ]
+  },
+  {
     "key": "correctness||e:\\ai\\comfy\\daylyart\\2026-11-30\\generations\\stylecomposition\\bouguereau_stylecomp_action_30112026.png|2fd4dc6d|action|best|but",
     "sign": "keep",
     "score": 0.9,
@@ -130,6 +193,27 @@
     "workflows": [],
     "notes": [
       "pid f8c7e593 boy holds hoop by hand instead of guiding with stick; bright circle weaker."
+    ]
+  },
+  {
+    "key": "correctness|prompt_batch_preflight|e:\\ai\\comfy\\daylyart\\2026-12-17\\2026-12-17_josef_lada_lora\\configs\\preflight_prompts.json|adjectives|attributes|avoid|clear",
+    "sign": "avoid",
+    "score": -0.9,
+    "confidence": 0.5,
+    "rank": 0.495,
+    "count": 1,
+    "explicit": 1,
+    "aspects": [
+      "correctness"
+    ],
+    "targets": [
+      "E:\\AI\\Comfy\\DaylyArt\\2026-12-17\\2026-12-17_josef_lada_lora\\configs\\preflight_prompts.json"
+    ],
+    "workflows": [
+      "prompt_batch_preflight"
+    ],
+    "notes": [
+      "User: avoid piled-up disconnected adjectives like 'one small knee-high round tin robot'; model treats them as loose attributes, not one coherent object. Prefer one clear shape cue in a short prompt."
     ]
   },
   {

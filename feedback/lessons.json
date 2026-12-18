@@ -158,6 +158,111 @@
     ]
   },
   {
+    "key": "correctness|prompt_batch_preflight|e:\\ai\\comfy\\daylyart\\2026-12-17\\generations\\validation\\lada_trigonly_goal\\preflight\\images\\r7__b_r7_rolling__seed17122026.png|alone|and|ball|but",
+    "sign": "avoid",
+    "score": -1.8,
+    "confidence": 0.5,
+    "rank": 0.99,
+    "count": 1,
+    "explicit": 1,
+    "aspects": [
+      "correctness"
+    ],
+    "targets": [
+      "E:\\AI\\Comfy\\DaylyArt\\2026-12-17\\Generations\\Validation\\lada_trigonly_goal\\preflight\\images\\r7__B_r7_rolling__seed17122026.png"
+    ],
+    "workflows": [
+      "prompt_batch_preflight"
+    ],
+    "notes": [
+      "User rejected r7: not a robot but a plain ball, and the human is an unclear man (not a readable soldier). Spherical shape alone loses robot identity."
+    ]
+  },
+  {
+    "key": "correctness|prompt_batch_preflight|e:\\ai\\comfy\\daylyart\\2026-12-17\\generations\\validation\\lada_trigonly_goal\\preflight\\sheets\\r8_sheet.jpg|action|both|cases|center",
+    "sign": "avoid",
+    "score": -1.8,
+    "confidence": 0.5,
+    "rank": 0.99,
+    "count": 1,
+    "explicit": 1,
+    "aspects": [
+      "correctness"
+    ],
+    "targets": [
+      "E:\\AI\\Comfy\\DaylyArt\\2026-12-17\\Generations\\Validation\\lada_trigonly_goal\\preflight\\sheets\\r8_sheet.jpg"
+    ],
+    "workflows": [
+      "prompt_batch_preflight"
+    ],
+    "notes": [
+      "User rejected r8: both cases show R2D2-like droid on the left, a man in uniform walking toward viewer in center, plus a person of unclear gender on the right. Count/placement/action wrong (3 figures). 'Droid' triggers Star Wars R2D2 cue."
+    ]
+  },
+  {
+    "key": "correctness|prompt_batch_preflight|e:\\ai\\comfy\\daylyart\\2026-12-17\\generations\\validation\\lada_trigonly_goal\\preflight\\sheets\\r9_sheet.jpg|9b48|a9fe|adding|almost",
+    "sign": "avoid",
+    "score": -1.8,
+    "confidence": 0.5,
+    "rank": 0.99,
+    "count": 1,
+    "explicit": 1,
+    "aspects": [
+      "correctness"
+    ],
+    "targets": [
+      "E:\\AI\\Comfy\\DaylyArt\\2026-12-17\\Generations\\Validation\\lada_trigonly_goal\\preflight\\sheets\\r9_sheet.jpg"
+    ],
+    "workflows": [
+      "prompt_batch_preflight"
+    ],
+    "notes": [
+      "User rejected r9: a9fe (r9_two) lone unfinished android-logo-like robot deep in frame plus almost invisible second robot on right, no soldier. 9b48 (r9_simple) two robots, one like a diver, second unclear, no soldier. Adding 'only two figures' dropped the human soldier."
+    ]
+  },
+  {
+    "key": "correctness|prompt_batch_preflight|e:\\ai\\comfy\\daylyart\\2026-12-17\\generations\\validation\\lada_trigonly_goal\\preflight\\sheets\\r10_sheet.jpg|backs|both|broke|cases",
+    "sign": "avoid",
+    "score": -1.8,
+    "confidence": 0.5,
+    "rank": 0.99,
+    "count": 1,
+    "explicit": 1,
+    "aspects": [
+      "correctness"
+    ],
+    "targets": [
+      "E:\\AI\\Comfy\\DaylyArt\\2026-12-17\\Generations\\Validation\\lada_trigonly_goal\\preflight\\sheets\\r10_sheet.jpg"
+    ],
+    "workflows": [
+      "prompt_batch_preflight"
+    ],
+    "notes": [
+      "User rejected r10: two soldiers with backs to us in both cases. 'Male soldier' wording broke count/identity/pose."
+    ]
+  },
+  {
+    "key": "correctness|prompt_batch_preflight|e:\\ai\\comfy\\daylyart\\2026-12-17\\generations\\validation\\lada_trigonly_goal\\preflight\\images\\r11__b_r11_human_nofemale__seed17122026.png|adding|again|coming|female",
+    "sign": "avoid",
+    "score": -1.8,
+    "confidence": 0.5,
+    "rank": 0.99,
+    "count": 1,
+    "explicit": 1,
+    "aspects": [
+      "correctness"
+    ],
+    "targets": [
+      "E:\\AI\\Comfy\\DaylyArt\\2026-12-17\\Generations\\Validation\\lada_trigonly_goal\\preflight\\images\\r11__B_r11_human_nofemale__seed17122026.png"
+    ],
+    "workflows": [
+      "prompt_batch_preflight"
+    ],
+    "notes": [
+      "User rejected r11: two robots coming toward us. Adding female-negative to r4 structure removed the human soldier again."
+    ]
+  },
+  {
     "key": "correctness||e:\\ai\\comfy\\daylyart\\2026-11-30\\generations\\stylecomposition\\bouguereau_stylecomp_action_30112026.png|2fd4dc6d|action|best|but",
     "sign": "keep",
     "score": 0.9,

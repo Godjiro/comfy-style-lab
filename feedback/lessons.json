@@ -263,6 +263,48 @@
     ]
   },
   {
+    "key": "correctness|style_parity_gate|e:\\ai\\comfy\\daylyart\\2026-12-23\\2026-12-23_josef_lada_zimage_lora\\journal.md|adds|all|does|hatching",
+    "sign": "avoid",
+    "score": -1.8,
+    "confidence": 0.5,
+    "rank": 0.99,
+    "count": 1,
+    "explicit": 1,
+    "aspects": [
+      "correctness"
+    ],
+    "targets": [
+      "E:\\AI\\Comfy\\DaylyArt\\2026-12-23\\2026-12-23_josef_lada_zimage_lora\\Journal.md"
+    ],
+    "workflows": [
+      "style_parity_gate"
+    ],
+    "notes": [
+      "User: LoRA strength 0.85 does not work at all; higher strength adds hatching/overbake, not Lada style. Stop treating 0.85 as a usable strength."
+    ]
+  },
+  {
+    "key": "quality|zimage_v2_style_lora|e:\\ai\\comfy\\daylyart\\2026-12-23\\generations\\validation\\svejk_zimage_v2\\images|all|also|candidates|checkpoint",
+    "sign": "avoid",
+    "score": -1.44,
+    "confidence": 0.5,
+    "rank": 0.792,
+    "count": 1,
+    "explicit": 1,
+    "aspects": [
+      "quality"
+    ],
+    "targets": [
+      "E:\\AI\\Comfy\\DaylyArt\\2026-12-23\\Generations\\Validation\\svejk_zimage_v2\\images"
+    ],
+    "workflows": [
+      "zimage_v2_style_lora"
+    ],
+    "notes": [
+      "User: none of the v2 renders is even remotely close to Josef Lada style; all 6 (checkpoint, strength) candidates rejected, fallback ep04 s0.85 also rejected."
+    ]
+  },
+  {
     "key": "correctness||e:\\ai\\comfy\\daylyart\\2026-11-30\\generations\\stylecomposition\\bouguereau_stylecomp_action_30112026.png|2fd4dc6d|action|best|but",
     "sign": "keep",
     "score": 0.9,
